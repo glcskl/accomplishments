@@ -29,7 +29,7 @@ A personal record of hackathon results, olympiad and competition placements, sci
 | First places | 2 |
 | Hackathons and IT competitions | 6 |
 | Competition and olympiad placements | 10+ |
-| Scientific publications | 4 (+3 in MSU / VSU / TSU collections) |
+| Scientific publications | 7 (+3 in MSU / VSU / TSU collections) |
 | Public repositories | 15 |
 | Sports achievements | 15+ |
 
@@ -48,12 +48,13 @@ A personal record of hackathon results, olympiad and competition placements, sci
 
 | Result | Event | Host, city and date |
 | --- | --- | --- |
-| **1st place** | HR management olympiad, XI International conference "Personnel Management in the Global World" | Voronezh State University (RU), late 2025 |
+| **1st place** | HR management olympiad, XI International conference "Personnel Management in the Global World" | Voronezh State University (RU), 21.11.2025 |
 | **Diploma, 1st degree**, "Best social project" | Business-ideas contest, project **"BezVreda"** (Harm-Free) | Smolensk State University, spring 2025 |
-| **Winner**, "Economic security" section | IX International forum **"Ars Sacra Audit"** | MSU Higher School of Audit, 09.12.2025 |
+| **Prize-winner**, "Economic security" section | IX International forum **"Ars Sacra Audit"** | MSU Higher School of Audit, 09.12.2025 |
 | **2nd team place (round 2), 1–3 places (round 3)** | V All-Russian olympiad with international participation | 2025, team EEb-4 |
 | **2nd place** | International economic olympiad | 2025, team EEb-4 |
 | **2nd place** | XIX International student research forum "Student Scientific Winter in Brest 2025" | Brest, 18–19.12.2025 |
+| **Diploma, 1st degree** | Research contest "Structural Transformation of the Economy of the Arctic Regions" | IPRE RAS, Saint Petersburg, 2024 |
 | **2nd place** | Research contest "Structural Transformation of the Economy of the Arctic Regions" | IPRE RAS, Saint Petersburg, 12–13.11.2025 |
 | **2nd place** | Essay contest "From Idea to Startup", project "VSTU Science Night" | VSTU, order No. 175 of 14.04.2025 |
 | **Participant** | V International contest of innovations and entrepreneurship of the SCO countries | Great Stone, 11–12.05.2026 |
@@ -63,23 +64,26 @@ A personal record of hackathon results, olympiad and competition placements, sci
 
 **Talks:**
 
-- Talk at the **59th International Scientific and Technical Conference "ESTES-2026"** (VSTU, 15.04.2026).
+- Talk **"Cryptocurrencies and ESG: Contours of a New Reality"** at the **59th International Scientific and Technical Conference "ESTES-2026"** (VSTU, 15.04.2026).
 - Participation in the **XX International conference "NIRS FEU-2026"** (Yanka Kupala State University of Grodno, 17.04.2026).
 - Member of the student research group of the ISaT department, VSTU.
 
-**Publications** — verified in the VSTU repository:
+**Publications** — verified in university repositories:
 
 | # | Publication | Venue, year | Pages | Link |
 | --- | --- | --- | --- | --- |
-| 1 | *World Reserve Currencies* — H. M. Tokar, I. Yu. Semenchukova | Abstracts of the 58th International Scientific and Technical Conference "ESTES-2025", VSTU, Vitebsk, 2025 | 137–139 | [handle/21462](https://rep.vstu.by/handle/123456789/21462) |
-| 2 | *Cybersecurity as the Foundation of Sustainable Development of Society* — K. A. Mitskevich, H. M. Tokar, H. I. Shkredov, K. I. Kraenkova | Proceedings of the 57th International Scientific and Technical Conference, VSTU, 2024, vol. 1 | 152–155 | [handle/19175](https://rep.vstu.by/handle/123456789/19175) |
-| 3 | *Innovation as a Driver of Sustainable Economic Development* — V. K. Egorova, H. M. Tokar | Proceedings of the 57th International Scientific and Technical Conference, VSTU, 2024, vol. 1 | 308–310 | [handle/19237](https://rep.vstu.by/handle/123456789/19237) |
-| 4 | *Practical Competence Growth from Participating in the Innovative Solutions Contest "Space Hackathon with MTS"* — H. M. Tokar, K. V. Andreyanov, M. D. Proskochilov et al. | Proceedings of the 58th International Scientific and Technical Conference "ESTES-2025", VSTU, 2025, vol. 2 | 313–314 | [handle/21243](https://rep.vstu.by/handle/123456789/21243) |
+| 1 | *Cryptocurrencies and ESG: Contours of a New Reality* — K. I. Kraenkova, H. M. Tokar | Abstracts of the 59th International Scientific and Technical Conference "Education and Science in the Development of Technology, Economy and Society" (ESTES-2026), VSTU, Vitebsk, 2026 | 153–154 | [programme](https://vstu.by/files/science/conference/estes_2026.pdf) |
+| 2 | *World Reserve Currencies* — H. M. Tokar, I. Yu. Semenchukova | Abstracts of the 58th International Scientific and Technical Conference "ESTES-2025", VSTU, Vitebsk, 2025 | 137–139 | [handle/21462](https://rep.vstu.by/handle/123456789/21462) |
+| 3 | *Cybersecurity as the Foundation of Sustainable Development of Society* — K. A. Mitskevich, H. M. Tokar, H. I. Shkredov, K. I. Kraenkova | Proceedings of the 57th International Scientific and Technical Conference, VSTU, 2024, vol. 1 | 152–155 | [handle/19175](https://rep.vstu.by/handle/123456789/19175) |
+| 4 | *Innovation as a Driver of Sustainable Economic Development* — V. K. Egorova, H. M. Tokar | Proceedings of the 57th International Scientific and Technical Conference, VSTU, 2024, vol. 1 | 308–310 | [handle/19237](https://rep.vstu.by/handle/123456789/19237) |
+| 5 | *Practical Competence Growth from Participating in the Innovative Solutions Contest "Space Hackathon with MTS"* — H. M. Tokar, K. V. Andreyanov, M. D. Proskochilov et al. | Proceedings of the 58th International Scientific and Technical Conference "ESTES-2025", VSTU, 2025, vol. 2 | 313–314 | [handle/21243](https://rep.vstu.by/handle/123456789/21243) |
+| 6 | *Key Trends in the Development of the Cryptocurrency Industry and Directions for Forming ESG Standards for the EAEU* — H. M. Tokar, K. I. Kraenkova | Collection of Scientific Works of Students and Master's Students of the XIX International Student Scientific Forum "Student Scientific Winter in Brest 2025", BrSTU, Brest, 2025 | 347–350 | [handle/53013](https://rep.bstu.by/handle/data/53013) |
+| 7 | *MoneyHonor.AI as an Intelligent Platform for Identifying Corruption and Fraud Risks in Economic Systems* — H. M. Tokar; supervisor K. I. Kraenkova | Economics and Management of the 21st Century: From a Linear Model to a Circular One: Proceedings of the XX International Scientific Conference of Students, Master's Students and Postgraduates "NIRS FEU-2026", Yanka Kupala State University of Grodno, Grodno, 2026 | 301–305 | [elib/914607](https://elib.grsu.by/savePlaces/914607) |
 
 - Further publications in the collections of MSU named after Lomonosov (2025), VSU (RU, 2025), TSU (RU, 2025).
 - Conference participant profile at MSU "Lomonosov": [conf.msu.ru](https://conf.msu.ru/rus/user/profile/1080330).
 
-> Publications 1–4 are deposited in the VSTU library repository: [rep.vstu.by](https://rep.vstu.by) (ISSN 2522-1647).
+> Publications 2–5 are deposited in the VSTU library repository ([rep.vstu.by](https://rep.vstu.by), ISSN 2522-1647), 6 — in the BrSTU repository, 7 — in the GrSU electronic library. Publication 1 is confirmed by the conference programme.
 
 ## Organisational and university activity
 
@@ -118,7 +122,8 @@ A complete PDF portfolio (44 MB) is available as a [release download](https://gi
 Achievements are confirmed by diplomas and certificates (copies kept at the department) or by official university publications:
 [vstu.by](https://vstu.by), [rep.vstu.by](https://rep.vstu.by), [ef.vstu.by](https://ef.vstu.by),
 [eeb.vstu.by](https://eeb.vstu.by), [isit.vstu.by](https://isit.vstu.by), [vsu.by](https://vsu.by),
-[audit.msu.ru](https://audit.msu.ru), [nic.vstu.by](https://nic.vstu.by), [t.me/VSTU_VITEBSK](https://t.me/VSTU_VITEBSK).
+[audit.msu.ru](https://audit.msu.ru), [nic.vstu.by](https://nic.vstu.by), [rep.bstu.by](https://rep.bstu.by),
+[elib.grsu.by](https://elib.grsu.by), [t.me/VSTU_VITEBSK](https://t.me/VSTU_VITEBSK).
 
 ## Contacts
 
@@ -129,6 +134,6 @@ Achievements are confirmed by diplomas and certificates (copies kept at the depa
 
 ## Notes
 
-This repository is a personal achievements profile. Dates and figures are taken from official VSTU publications and from diplomas; the research entries link straight to the records in the VSTU repository. It is not affiliated with the university and is maintained on a best-effort basis.
+This repository is a personal achievements profile. Dates and figures are taken from official university publications and from diplomas; the research entries link straight to the records in the university repositories. It is not affiliated with the university and is maintained on a best-effort basis.
 
 
